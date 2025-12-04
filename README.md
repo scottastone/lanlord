@@ -1,29 +1,29 @@
-# 🏰 LanLord
+# LanLord
 
 ![Python](https://img.shields.io/badge/python-3.10+-blue.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 ![Platform](https://img.shields.io/badge/platform-linux-lightgrey.svg)
 
-**LanLord** is a powerful, modern, and user-friendly network investigation tool designed to give you complete visibility over your local network. 
+**LanLord** is a powerful, modern, and user-friendly network investigation tool designed to give you complete visibility over your local network.
 
 With a beautiful terminal interface powered by `rich`, LanLord scans your network, identifies devices, resolves hostnames (including mDNS/Bonjour), and provides detailed vendor information—all without needing root privileges for every run.
 
 ---
 
-## ✨ Features
+## Features
 
-- **🔍 Fast Network Scanning**: Rapidly discovers active devices using ARP scans.
-- **🏷️ Smart Device Identification**:
+- **Fast Network Scanning**: Rapidly discovers active devices using ARP scans.
+- **Smart Device Identification**:
   - **Vendor Lookup**: Uses an extensive database to identify device manufacturers.
   - **Hostname Resolution**: Resolves hostnames via DNS and mDNS (Bonjour) for Apple, Linux, and IoT devices.
-- **🎨 Beautiful UI**: Clean, tabulated output with color-coded status indicators.
-- **📊 Network Statistics**: View total devices, subnet capacity, and network utilization at a glance.
-- **🚀 Non-Root Execution**: Includes a build system that capabilities to the binary, allowing it to run without `sudo`.
-- **📦 Standalone Binary**: Easily package the tool into a single portable executable.
+- **Beautiful UI**: Clean, tabulated output with color-coded status indicators.
+- **Network Statistics**: View total devices, subnet capacity, and network utilization at a glance.
+- **Non-Root Execution**: Includes a build system that applies capabilities to the binary, allowing it to run without `sudo`.
+- **Standalone Binary**: Easily package the tool into a single portable executable.
 
 ---
 
-## 🚀 Installation
+## Installation
 
 ### Prerequisites
 
@@ -48,7 +48,7 @@ With a beautiful terminal interface powered by `rich`, LanLord scans your networ
 
 ---
 
-## 🛠️ Usage
+## Usage
 
 ### Running from Source
 
@@ -75,7 +75,7 @@ LanLord includes a build script that packages the application and automatically 
 
 ---
 
-## 🖥️ Output Example
+## Output Example
 
 ```text
 ╭───────────────────────────────────────────── Network Information ──────────────────────────────────────────────╮
@@ -96,7 +96,7 @@ LanLord includes a build script that packages the application and automatically 
 
 ---
 
-## 🔧 Configuration
+## Configuration
 
 - **Update Vendor Database**:
   To ensure you have the latest MAC address vendor mappings, run:
@@ -106,7 +106,7 @@ LanLord includes a build script that packages the application and automatically 
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
@@ -118,6 +118,6 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ---
 
-## 📄 License
+## License
 
 Distributed under the MIT License. See `LICENSE` for more information.
