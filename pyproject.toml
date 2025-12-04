@@ -1,0 +1,18 @@
+[project]
+name = "lanlord"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "mac-vendor-lookup>=0.1.15",
+    "manuf>=1.1.5",
+    "netifaces>=0.11.0",
+    "rich>=14.2.0",
+    "scapy>=2.6.1",
+]
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.17.0",
+]
